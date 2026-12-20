@@ -17,3 +17,21 @@ class Solution {
         }
     }
 }
+
+// Cleaner soln
+// O(n) & O(1)
+class Solution {
+    public void moveZeroes(int[] nums) {
+        int rep = 0;
+        int curr = 0;
+        while (curr<nums.length){
+            if (nums[curr] != 0){
+                int temp = nums[curr];
+                nums[curr] = 0;
+                nums[rep] = temp;
+                rep++;
+            }
+            curr++;
+        }
+    }
+}
